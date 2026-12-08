@@ -1,0 +1,38 @@
+name: Light a star
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  star:
+    if: startsWith(github.event.issue.title, 'smile|')
+    runs-on: ubuntu-latest
+    env:
+      LOGIN: ${{ github.event.issue.user.login }}
+      TITLE: ${{ github.event.issue.title }}
+      BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the star
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5 6 7 8; do
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+            python3 sky.py
+            git add stars.json assets/sky.svg README.md
+            git diff --cached --quiet && exit 0
+            git commit -m "A new light in the sky"
+            git push origin "HEAD:$BRANCH" && exit 0
+            sleep $((RANDOM % 10 + 2))
+          done
+          exit 1
+      - name: Thank the visitor
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ github.event.issue.html_url }}
+        run: |
+          gh issue close "$URL" --comment "Your star is up. Now smile, you are alive. See it at https://github.com/${{ github.repository }}"
