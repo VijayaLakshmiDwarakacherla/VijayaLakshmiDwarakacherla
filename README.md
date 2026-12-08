@@ -16,42 +16,61 @@
 
 <h3 align="center">✦ Stars I've lit</h3>
 
-<table align="center">
-<tr>
-<td colspan="2" valign="top">
+<p align="center">
+  <b>🌟 Video Anomaly Localization</b><br>
+  <sub>SDE Intern at Thales · Jan – Jul 2026</sub><br><br>
+  <i>A custom neural network that spots unusual things in video, and the pipeline that makes it run fast.</i><br><br>
+  <img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" height="28"><br>
+  <img src="https://img.shields.io/badge/ONNX-b8860b?style=flat-square">
+  <img src="https://img.shields.io/badge/TensorRT-b8860b?style=flat-square">
+  <img src="https://img.shields.io/badge/iceoryx2-b8860b?style=flat-square">
+</p>
 
-**🌟 Video Anomaly Localization at Thales** <sub>· SDE Intern · Jan – Jul 2026</sub><br>
-<sub>Designed a custom row-partitioned MLP that splits each 49-pixel patch into seven rows and learns them through separate branches, then built the full pipeline to train and deploy it fast. Graph optimization, ONNX export and FP32→FP16 quantization cut latency and memory bandwidth, with zero-copy shared-memory IPC through iceoryx2.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" height="28">
-<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
-<img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white">
-<img src="https://img.shields.io/badge/iceoryx2-4D4D4D?style=flat-square">
+<details align="center">
+<summary><sub>how it works</sub></summary>
+<br>
+<sub>Each 49-pixel patch is split into seven rows, and each row is learned by its own MLP branch.<br>
+Graph optimization, ONNX export and FP32→FP16 quantization cut latency and memory bandwidth,<br>
+with zero-copy shared-memory IPC through iceoryx2.</sub>
+</details>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p align="center">· ✦ ·</p>
 
-**🛰️ Finding Your Way Without GPS**<br>
-<sub>Lets a drone figure out where it is by matching its camera view against satellite maps. A Siamese network compares aerial and satellite views, an altitude-aware pipeline fetches the right map tiles, and it runs live in ArduPilot SITL via MAVLink at 30+ FPS.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28">
-<img src="https://img.shields.io/badge/ArduPilot-0f766e?style=flat-square">
-<img src="https://img.shields.io/badge/MAVLink-0f766e?style=flat-square"><br>
-<a href="REPO_LINK">code</a>
+<p align="center">
+  <b>🛰️ Finding Your Way Without GPS</b><br><br>
+  <i>A drone that figures out where it is by comparing what it sees with satellite maps.</i><br><br>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28"><br>
+  <img src="https://img.shields.io/badge/ArduPilot-0f766e?style=flat-square">
+  <img src="https://img.shields.io/badge/MAVLink-0f766e?style=flat-square"><br>
+  <a href="REPO_LINK">see the code →</a>
+</p>
 
-</td>
-<td width="50%" valign="top">
+<details align="center">
+<summary><sub>how it works</sub></summary>
+<br>
+<sub>A Siamese network matches aerial camera frames against georeferenced satellite tiles,<br>
+an altitude-aware pipeline fetches the right tiles on the fly,<br>
+and it all runs live in ArduPilot SITL over MAVLink at 30+ FPS.</sub>
+</details>
 
-**🛵 Tracking Two-Wheelers as Small as 6×8 Pixels**<br>
-<sub>Spots and follows tiny two-wheelers in messy traffic footage. A fine-tuned YOLOv8m with far-horizon tiling and 4× ROI enlargement finds them, and my own AMT tracker follows each one through a 7-dimensional motion state, matched frame to frame with the Hungarian algorithm. No off-the-shelf tracker used.</sub><br><br>
-<img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28">
-<img src="https://img.shields.io/badge/YOLOv8-be3a64?style=flat-square">
-<img src="https://img.shields.io/badge/Hungarian_Algorithm-be3a64?style=flat-square"><br>
-<a href="REPO_LINK">code</a>
+<p align="center">· ✦ ·</p>
 
-</td>
-</tr>
-</table>
+<p align="center">
+  <b>🛵 Tracking small Two-Wheelers</b><br><br>
+  <i>Finding and following tiny bikes in chaotic traffic, with a tracker I built from scratch.</i><br><br>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28"><br>
+  <img src="https://img.shields.io/badge/YOLOv8-be3a64?style=flat-square">
+  <img src="https://img.shields.io/badge/Hungarian_Algorithm-be3a64?style=flat-square"><br>
+  <a href="REPO_LINK">see the code →</a>
+</p>
+
+<details align="center">
+<summary><sub>how it works</sub></summary>
+<br>
+<sub>A fine-tuned YOLOv8m with far-horizon tiling and 4× ROI enlargement catches the tiny targets.<br>
+My AMT tracker models each bike in a 7-dimensional motion state<br>
+and matches them frame to frame with the Hungarian algorithm.</sub>
+</details>
 
 ---
 
