@@ -66,6 +66,8 @@ A domain-adaptive spatiotemporal pipeline for targets as diminutive as 6×8 pixe
   <img src="https://skillicons.dev/icons?i=figma,latex,powershell&theme=dark" />
 </p>
 
+---
+
 <h3 align="center">🌙 Observatory log</h3>
 
 <p align="center">
