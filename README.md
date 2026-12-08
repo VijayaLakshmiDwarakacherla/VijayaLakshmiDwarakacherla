@@ -14,6 +14,45 @@
 
 ---
 
+<h3 align="center">✦ Stars I've lit</h3>
+
+<table align="center">
+<tr>
+<td colspan="2" valign="top">
+
+**🌟 Video Anomaly Localization at Thales** <sub>· SDE Intern · Jan – Jul 2026</sub><br>
+<sub>Designed a custom row-partitioned MLP that splits each 49-pixel patch into seven rows and learns them through separate branches, then built the full pipeline to train and deploy it fast. Graph optimization, ONNX export and FP32→FP16 quantization cut latency and memory bandwidth, with zero-copy shared-memory IPC through iceoryx2.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" height="28">
+<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
+<img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white">
+<img src="https://img.shields.io/badge/iceoryx2-4D4D4D?style=flat-square">
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🛰️ Finding Your Way Without GPS**<br>
+<sub>Lets a drone figure out where it is by matching its camera view against satellite maps. A Siamese network compares aerial and satellite views, an altitude-aware pipeline fetches the right map tiles, and it runs live in ArduPilot SITL via MAVLink at 30+ FPS.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28">
+<img src="https://img.shields.io/badge/ArduPilot-0f766e?style=flat-square">
+<img src="https://img.shields.io/badge/MAVLink-0f766e?style=flat-square"><br>
+<a href="REPO_LINK">code</a>
+
+</td>
+<td width="50%" valign="top">
+
+**🛵 Tracking Two-Wheelers as Small as 6×8 Pixels**<br>
+<sub>Spots and follows tiny two-wheelers in messy traffic footage. A fine-tuned YOLOv8m with far-horizon tiling and 4× ROI enlargement finds them, and my own AMT tracker follows each one through a 7-dimensional motion state, matched frame to frame with the Hungarian algorithm. No off-the-shelf tracker used.</sub><br><br>
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28">
+<img src="https://img.shields.io/badge/YOLOv8-be3a64?style=flat-square">
+<img src="https://img.shields.io/badge/Hungarian_Algorithm-be3a64?style=flat-square"><br>
+<a href="REPO_LINK">code</a>
+
+</td>
+</tr>
+</table>
+
 ---
 
 <h3 align="center">🔭 Constellations I navigate by</h3>
