@@ -14,63 +14,37 @@
 
 ---
 
-<h3 align="center">✦ Stars I've lit</h3>
+## ✦ Stars I've lit
 
-<p align="center">
-  <b>🌟 Video Anomaly Localization</b><br>
-  <sub>SDE Intern at Thales · Jan – Jul 2026</sub><br><br>
-  <i>A custom neural network that spots unusual things in video, and the pipeline that makes it run fast.</i><br><br>
-  <img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" height="28"><br>
-  <img src="https://img.shields.io/badge/ONNX-b8860b?style=flat-square">
-  <img src="https://img.shields.io/badge/TensorRT-b8860b?style=flat-square">
-  <img src="https://img.shields.io/badge/iceoryx2-b8860b?style=flat-square">
-</p>
+### 🌟 Row-Partitioned MLPs for Video Anomaly Localization
+`SDE Intern @ Thales` · `Jan – Jul 2026`
 
-<details align="center">
-<summary><sub>how it works</sub></summary>
-<br>
-<sub>Each 49-pixel patch is split into seven rows, and each row is learned by its own MLP branch.<br>
-Graph optimization, ONNX export and FP32→FP16 quantization cut latency and memory bandwidth,<br>
-with zero-copy shared-memory IPC through iceoryx2.</sub>
-</details>
+A bespoke architecture that factorizes each 49-pixel patch into seven spatially ordered row representations, each propagated through an independent hierarchical MLP branch, decomposing the spatial manifold before recombining it for anomaly localization. Deployed end to end through computational-graph optimization, ONNX serialization and FP32→FP16 mixed-precision quantization on TensorRT, with zero-copy shared-memory inter-process communication via Eclipse iceoryx2 to minimize inference latency and memory-bandwidth pressure.
 
-<p align="center">· ✦ ·</p>
+> 🗣️ **In human:** I taught a neural network to read video like a book, one row at a time, then put it on a strict diet so it runs faster and eats less memory.
 
-<p align="center">
-  <b>🛰️ Finding Your Way Without GPS</b><br><br>
-  <i>A drone that figures out where it is by comparing what it sees with satellite maps.</i><br><br>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28"><br>
-  <img src="https://img.shields.io/badge/ArduPilot-0f766e?style=flat-square">
-  <img src="https://img.shields.io/badge/MAVLink-0f766e?style=flat-square"><br>
-  <a href="REPO_LINK">see the code →</a>
-</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-b8860b?style=flat-square&logo=pytorch&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-b8860b?style=flat-square&logo=onnx&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-b8860b?style=flat-square&logo=nvidia&logoColor=white) ![iceoryx2](https://img.shields.io/badge/iceoryx2-b8860b?style=flat-square)
 
-<details align="center">
-<summary><sub>how it works</sub></summary>
-<br>
-<sub>A Siamese network matches aerial camera frames against georeferenced satellite tiles,<br>
-an altitude-aware pipeline fetches the right tiles on the fly,<br>
-and it all runs live in ArduPilot SITL over MAVLink at 30+ FPS.</sub>
-</details>
+---
 
-<p align="center">· ✦ ·</p>
+### 🛰️ Vision-Based Geolocation for GPS-Denied UAVs
+`Amrita Vishwa Vidyapeetham` · `Oct 2024`
 
-<p align="center">
-  <b>🛵 Tracking small Two-Wheelers</b><br><br>
-  <i>Finding and following tiny bikes in chaotic traffic, with a tracker I built from scratch.</i><br><br>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" height="28"><br>
-  <img src="https://img.shields.io/badge/YOLOv8-be3a64?style=flat-square">
-  <img src="https://img.shields.io/badge/Hungarian_Algorithm-be3a64?style=flat-square"><br>
-  <a href="REPO_LINK">see the code →</a>
-</p>
+A cross-view visual localization framework that resolves a UAV's position through discriminative metric learning: a Siamese network embeds oblique aerial frames and georeferenced satellite imagery into a shared similarity space, while an altitude-aware geospatial retrieval pipeline dynamically acquires scale-consistent satellite tiles for correspondence. Closed-loop integration with ArduPilot SITL over MAVLink enables real-time coordinate estimation and tracking at 30+ FPS.
 
-<details align="center">
-<summary><sub>how it works</sub></summary>
-<br>
-<sub>A fine-tuned YOLOv8m with far-horizon tiling and 4× ROI enlargement catches the tiny targets.<br>
-My AMT tracker models each bike in a 7-dimensional motion state<br>
-and matches them frame to frame with the Hungarian algorithm.</sub>
-</details>
+> 🗣️ **In human:** The drone lost GPS, so it looked down, squinted at some satellite maps, and went, *"oh, I'm right here."*
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0f766e?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-0f766e?style=flat-square&logo=opencv&logoColor=white) ![ArduPilot](https://img.shields.io/badge/ArduPilot-0f766e?style=flat-square) ![MAVLink](https://img.shields.io/badge/MAVLink-0f766e?style=flat-square) · [code →](REPO_LINK)
+
+---
+
+### 🛵 Adaptive Small-Object Detection & Motion-Based Two-Wheeler Tracking
+
+A domain-adaptive spatiotemporal pipeline for targets as diminutive as 6×8 pixels. A fine-tuned YOLOv8m backbone performs complementary global-frame and quadrilateral far-horizon tiled inference; each ROI undergoes 4× digital enlargement, geometry-aware filtering and class-aware post-processing to amplify weak visual representations prior to Non-Maximum Suppression. Identity persistence is handled by a proprietary **Adaptive Motion & Geometry (AMT) tracker**, which models every object in a seven-dimensional state space (centroid, projected area, aspect ratio, positional and area-change velocities) and resolves associations through Hungarian-algorithm bipartite optimization over a perspective-normalized composite cost function.
+
+> 🗣️ **In human:** At 6×8 pixels, a motorbike is basically a smudge. I built my own tracker to follow every single smudge, and it never once confused two of them. (Okay, rarely.)
+
+![YOLOv8](https://img.shields.io/badge/YOLOv8-be3a64?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-be3a64?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-be3a64?style=flat-square&logo=opencv&logoColor=white) ![Hungarian Algorithm](https://img.shields.io/badge/Hungarian_Algorithm-be3a64?style=flat-square) · [code →](REPO_LINK)
 
 ---
 
