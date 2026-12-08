@@ -1,4 +1,4 @@
-<img src="./assets/sky.svg?v=1ac8af0c" width="100%" alt="A night sky made of visitors. bro smile, you are alive, by ishu">
+<img src="./assets/sky.svg?v=143d3566" width="100%" alt="A night sky made of visitors. bro smile, you are alive, by ishu">
 
 <h3 align="center">You made it here. Leave a light.</h3>
 
