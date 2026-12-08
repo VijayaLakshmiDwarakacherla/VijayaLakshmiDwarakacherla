@@ -1,4 +1,4 @@
-<img src="./assets/sky.svg?v=4f53cda1" width="100%" alt="A night sky made of visitors. bro smile, you are alive, by ishu">
+<img src="./assets/sky.svg?v=1ac8af0c" width="100%" alt="A night sky made of visitors. bro smile, you are alive, by ishu">
 
 <h3 align="center">You made it here. Leave a light.</h3>
 
@@ -10,7 +10,7 @@
 
 <p align="center"><sub>Pick a color, press the green button on the next page, and come back in a minute.<br>Your username will appear publicly on this profile.</sub></p>
 
-<p align="center"><!--latest--><sub>No lights yet. Yours could be the first.</sub><!--/latest--></p>
+<p align="center"><!--latest--><sub>Latest lights: <a href="https://github.com/Jnagalakshmi22">@Jnagalakshmi22</a></sub><!--/latest--></p>
 
 ---
 
